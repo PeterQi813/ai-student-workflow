@@ -1,0 +1,24 @@
+{
+  "data": {
+    "type": "card",
+    "attributes": {
+      "goalTitle": "Initiate peer conversation",
+      "description": "Student will independently initiate conversation with a peer during unstructured time in 3 out of 5 opportunities across 2 consecutive sessions.",
+      "domain": "Social",
+      "priority": "Medium",
+      "currentMastery": 25,
+      "targetMastery": 60
+    },
+    "relationships": {
+      "student": {
+        "links": { "self": "../Student/test-student" }
+      }
+    },
+    "meta": {
+      "adoptsFrom": {
+        "module": "../learning-goal",
+        "name": "LearningGoal"
+      }
+    }
+  }
+}

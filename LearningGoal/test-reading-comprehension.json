@@ -1,0 +1,24 @@
+{
+  "data": {
+    "type": "card",
+    "attributes": {
+      "goalTitle": "Reading comprehension at grade level",
+      "description": "Student will answer comprehension questions about grade-level text with 80% accuracy across 3 consecutive sessions.",
+      "domain": "Reading",
+      "priority": "High",
+      "currentMastery": 35,
+      "targetMastery": 75
+    },
+    "relationships": {
+      "student": {
+        "links": { "self": "../Student/test-student" }
+      }
+    },
+    "meta": {
+      "adoptsFrom": {
+        "module": "../learning-goal",
+        "name": "LearningGoal"
+      }
+    }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "data": {
+    "type": "card",
+    "attributes": {
+      "studentName": "Test Student",
+      "studentInitials": "TS",
+      "dateLabel": "Mar 30, 2026",
+      "gradeLabel": "3rd Grade",
+      "category": "IEP",
+      "categoryTone": "iep",
+      "title": "Test Student — AI Test Workflow",
+      "preview": "Test AI evidence cards — type observations to see structured output",
+      "progressPercent": 0,
+      "progressTone": "iep",
+      "unreadCount": 0,
+      "composerPlaceholder": "Type any observation to test AI classification...",
+      "participants": [
+        { "initials": "LC", "name": "Mr. Chen", "role": "Lead Teacher", "tone": "teacher" }
+      ],
+      "messages": [
+        {
+          "initials": "",
+          "author": "System",
+          "sentAt": "8:00 AM",
+          "text": "Good morning! Test Student's daily workflow started. Goals: Addition facts to 10 (40%), Reading comprehension (35%), Initiate peer conversation (25%).",
+          "tone": "system",
+          "isBot": "true"
+        }
+      ],
+      "steps": [
+        {
+          "label": "Morning Circle",
+          "status": "upcoming",
+          "weight": 1,
+          "predicate": {
+            "group": "any",
+            "conditions": [
+              { "subject": "message", "textContains": "morning circle" },
+              { "subject": "message", "textContains": "circle time" },
+              { "subject": "message", "textContains": "morning" }
+            ]
+          }
+        },
+        {
+          "label": "DI Math",
+          "status": "upcoming",
+          "weight": 1,
+          "predicate": {
+            "group": "any",
+            "conditions": [
+              { "subject": "message", "textContains": "math" },
+              { "subject": "message", "textContains": "addition" },
+              { "subject": "message", "textContains": "counting" }
+            ]
+          }
+        },
+        {
+          "label": "Reading Workshop",
+          "status": "upcoming",
+          "weight": 1,
+          "predicate": {
+            "group": "any",
+            "conditions": [
+              { "subject": "message", "textContains": "reading" },
+              { "subject": "message", "textContains": "comprehension" },
+              { "subject": "message", "textContains": "book" }
+            ]
+          }
+        },
+        {
+          "label": "Snack / Recess",
+          "status": "upcoming",
+          "weight": 1,
+          "predicate": {
+            "group": "any",
+            "conditions": [
+              { "subject": "message", "textContains": "snack" },
+              { "subject": "message", "textContains": "recess" },
+              { "subject": "message", "textContains": "lunch" }
+            ]
+          }
+        },
+        {
+          "label": "Social Skills Group",
+          "status": "upcoming",
+          "weight": 1,
+          "predicate": {
+            "group": "any",
+            "conditions": [
+              { "subject": "message", "textContains": "social" },
+              { "subject": "message", "textContains": "conversation" },
+              { "subject": "message", "textContains": "peer" }
+            ]
+          }
+        },
+        {
+          "label": "Science / Art",
+          "status": "upcoming",
+          "weight": 1,
+          "predicate": {
+            "group": "any",
+            "conditions": [
+              { "subject": "message", "textContains": "science" },
+              { "subject": "message", "textContains": "art" },
+              { "subject": "message", "textContains": "project" }
+            ]
+          }
+        }
+      ],
+      "attachments": []
+    },
+    "relationships": {
+      "student": {
+        "links": { "self": "../Student/test-student" }
+      }
+    },
+    "meta": {
+      "adoptsFrom": {
+        "module": "../student-day-workflow",
+        "name": "StudentDayWorkflow"
+      }
+    }
+  }
+}

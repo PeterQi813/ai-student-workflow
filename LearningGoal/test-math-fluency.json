@@ -1,0 +1,24 @@
+{
+  "data": {
+    "type": "card",
+    "attributes": {
+      "goalTitle": "Addition facts to 10",
+      "description": "Student will solve single-digit addition facts (sums to 10) with 90% accuracy across 3 consecutive sessions.",
+      "domain": "Math",
+      "priority": "High",
+      "currentMastery": 40,
+      "targetMastery": 80
+    },
+    "relationships": {
+      "student": {
+        "links": { "self": "../Student/test-student" }
+      }
+    },
+    "meta": {
+      "adoptsFrom": {
+        "module": "../learning-goal",
+        "name": "LearningGoal"
+      }
+    }
+  }
+}
